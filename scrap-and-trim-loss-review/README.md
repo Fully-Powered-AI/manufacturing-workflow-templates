@@ -27,7 +27,7 @@ The plant manager or operations manager starts it at the end of each week or mon
 
 ## What they supply
 
-- **The scrap records** for the period, as a spreadsheet export: one row per scrap or trim entry, with its date, shift, machine, product, order, material, whether it is scrap or trim, the reason code, the quantity and its unit.
+- **The scrap records** for the period, as a spreadsheet export from your manufacturing execution system or the scrap log you keep: one row per scrap or trim entry, with its date, shift, machine, product, order, material, whether it is scrap or trim, the reason code, the quantity and its unit.
 - **The production counts:** good and rejected units for each order, date, shift and machine.
 - **The material issues:** what was issued to each order and what came back.
 - **The material per good unit** from the material specifications: how much material ends up in one finished part.
